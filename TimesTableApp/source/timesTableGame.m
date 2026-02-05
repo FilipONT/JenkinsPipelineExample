@@ -1,6 +1,7 @@
 classdef timesTableGame < handle
     %TIMESTABLEGAME A simple educational app that asks times tables.
     
+    
     % Copyright 2018-2022 The MathWorks, Inc.
     
     properties
